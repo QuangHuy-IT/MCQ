@@ -1,0 +1,39 @@
+## MCQ 1
+Question: Khi làm bài trên hệ thống, tài khoản và mật khẩu là gì?
+A) MSV viết thường
+B) MSV viết hoa
+C) Tên của sinh viên
+D) Ngày tháng năm sinh
+Correct Answer: B) MSV viết hoa
+
+## MCQ 2
+Question: Để tránh lỗi ngoại lệ trên hệ thống, nên làm gì sau khi gửi dữ liệu?
+A) Đóng kết nối
+B) Flush dữ liệu
+C) Restart hệ thống
+D) Không làm gì
+Correct Answer: B) Flush dữ liệu
+
+## MCQ 3
+Question: Khi sử dụng IDE Netbeans để làm bài, cần chú ý gì?
+A) Cài Java Application
+B) Cài Java with Maven
+C) Cài Java Web
+D) Cài Java Desktop
+Correct Answer: A) Cài Java Application
+
+## MCQ 4
+Question: Đối với các bài Object của TCP, UDP và RMI, cần lưu ý gì về package?
+A) Package phải là package con của một package khác
+B) Package phải cùng cấp với các package khác
+C) Package phải có tên khác với package đề bài
+D) Package phải được tạo sau khi tạo project
+Correct Answer: B) Package phải cùng cấp với các package khác
+
+## MCQ 5
+Question: Khi code class các bài Object của các dạng TCP, UDP, RMI, cần làm gì?
+A) Khai báo package và implement Serializable
+B) Khai báo package nhưng không implement Serializable
+C) Không khai báo package và không implement Serializable
+D) Khai báo package và implement Cloneable
+Correct Answer: A) Khai báo package và implement Serializable

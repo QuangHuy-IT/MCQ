@@ -1,0 +1,39 @@
+## MCQ 1
+Question: What is the primary purpose of the KIT thí nghiệm IoT?
+A) To learn about computer networks
+B) To understand the basics of IoT devices and sensors
+C) To develop skills in programming languages other than C
+D) To design and build complex electronic circuits
+Correct Answer: B) To understand the basics of IoT devices and sensors
+
+## MCQ 2
+Question: What type of sensor is used to measure temperature and humidity in the experiment?
+A) Cảm biến siêu âm (Ultrasonic sensor)
+B) Cảm biến nhiệt độ, độ ẩm DHT11 (Temperature and Humidity sensor)
+C) Cảm biến âm thanh (Sound sensor)
+D) Cảm biến ánh sáng (Light sensor)
+Correct Answer: B) Cảm biến nhiệt độ, độ ẩm DHT11 (Temperature and Humidity sensor)
+
+## MCQ 3
+Question: What is the function of the ESP32 module in the KIT thí nghiệm IoT?
+A) To provide power to the system
+B) To connect the system to the internet
+C) To control and process data from sensors
+D) To display output on a screen
+Correct Answer: C) To control and process data from sensors
+
+## MCQ 4
+Question: What is the purpose of the Wire.h library in the Arduino IDE?
+A) To facilitate communication with DHT11 sensors
+B) To enable Wi-Fi connectivity
+C) To support I2C communication
+D) To provide a user interface
+Correct Answer: C) To support I2C communication
+
+## MCQ 5
+Question: What is the principle behind the operation of the cảm biến siêu âm US-015?
+A) It uses infrared light to detect objects
+B) It uses sound waves to measure distance
+C) It uses temperature changes to detect objects
+D) It uses light intensity to measure distance
+Correct Answer: B) It uses sound waves to measure distance

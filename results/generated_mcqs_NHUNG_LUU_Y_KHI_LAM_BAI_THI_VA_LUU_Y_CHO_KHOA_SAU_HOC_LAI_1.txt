@@ -1,0 +1,39 @@
+## MCQ 1
+Question: What is the importance of closing connections in TCP, especially in the context of the given problem?
+A) It helps in reducing memory usage
+B) It is necessary to avoid exceptions and ensure the code runs smoothly
+C) It is optional and does not affect the program's execution
+D) It is only required for UDP connections
+Correct Answer: B) It is necessary to avoid exceptions and ensure the code runs smoothly
+
+## MCQ 2
+Question: What should be used to send a String in TCP, according to the given text?
+A) writeUTF
+B) writeObject
+C) writeBytes
+D) println
+Correct Answer: B) writeObject
+
+## MCQ 3
+Question: How should the package be created for the TCP assignment, according to the instructions?
+A) As a sub-package of an existing package
+B) As a separate package with the same name as the assignment
+C) As a package with a different name than the assignment
+D) It does not matter how the package is created
+Correct Answer: B) As a separate package with the same name as the assignment
+
+## MCQ 4
+Question: Why is it recommended to use JDK with a high version for Web Services (WS)?
+A) Because it is faster
+B) Because it has more features
+C) Because the environment in the exam room only supports high versions of JDK
+D) Because it is more secure
+Correct Answer: C) Because the environment in the exam room only supports high versions of JDK
+
+## MCQ 5
+Question: What is the weightage of the final exam in the given course?
+A) 20%
+B) 30%
+C) 40%
+D) 50%
+Correct Answer: D) 50%

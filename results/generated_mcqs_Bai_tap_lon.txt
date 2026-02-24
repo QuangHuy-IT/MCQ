@@ -1,0 +1,119 @@
+## MCQ 1
+Question: What is the main goal of the enterprise described in the text?
+A) To design a database for a hotel management system
+B) To create a data warehouse for a sales system
+C) To develop an e-commerce platform
+D) To implement a customer relationship management system
+Correct Answer: B) To create a data warehouse for a sales system
+
+## MCQ 2
+Question: What type of customers does the enterprise have?
+A) Only individual customers
+B) Only business customers
+C) Both individual and business customers
+D) Only customers who make purchases through the mail
+Correct Answer: C) Both individual and business customers
+
+## MCQ 3
+Question: What is the purpose of the "Mặt hàng_được lưu trữ" table?
+A) To store information about customer orders
+B) To store information about products and their quantities in each store
+C) To store information about customer demographics
+D) To store information about sales transactions
+Correct Answer: B) To store information about products and their quantities in each store
+
+## MCQ 4
+Question: What is the relationship between a customer and a store?
+A) A customer can only shop at one store
+B) A customer can shop at multiple stores, but only in one city
+C) A customer can shop at multiple stores in multiple cities
+D) A customer is assigned to a specific store
+Correct Answer: C) A customer can shop at multiple stores in multiple cities
+
+## MCQ 5
+Question: What is the purpose of the "Văn phòng đại diện" table?
+A) To store information about customer orders
+B) To store information about products and their quantities in each store
+C) To store information about the representative offices in each city
+D) To store information about sales transactions
+Correct Answer: C) To store information about the representative offices in each city
+
+## MCQ 6
+Question: What type of analysis can be performed using the data warehouse?
+A) Only descriptive analysis
+B) Only predictive analysis
+C) Both descriptive and predictive analysis
+D) Only prescriptive analysis
+Correct Answer: C) Both descriptive and predictive analysis
+
+## MCQ 7
+Question: What is the purpose of the "Đơn đặt hàng" table?
+A) To store information about customer demographics
+B) To store information about products and their quantities in each store
+C) To store information about customer orders
+D) To store information about sales transactions
+Correct Answer: C) To store information about customer orders
+
+## MCQ 8
+Question: What is the relationship between a store and a city?
+A) A store can only be located in one city
+B) A store can be located in multiple cities
+C) A city can only have one store
+D) A city can have multiple stores, but only one representative office
+Correct Answer: A) A store can only be located in one city
+
+## MCQ 9
+Question: What is the purpose of the "Mặt hàng được đặt" table?
+A) To store information about products and their quantities in each store
+B) To store information about customer orders and the products they contain
+C) To store information about customer demographics
+D) To store information about sales transactions
+Correct Answer: B) To store information about customer orders and the products they contain
+
+## MCQ 10
+Question: What type of data is stored in the "Khách hàng" table?
+A) Only demographic information about customers
+B) Only information about customer orders
+C) Both demographic information and order history for customers
+D) Only information about customer payments
+Correct Answer: C) Both demographic information and order history for customers
+
+## MCQ 11
+Question: What is the purpose of the "Cửa hàng" table?
+A) To store information about customer demographics
+B) To store information about products and their quantities in each store
+C) To store information about the stores and their locations
+D) To store information about sales transactions
+Correct Answer: C) To store information about the stores and their locations
+
+## MCQ 12
+Question: What is the relationship between a product and a store?
+A) A product can only be sold in one store
+B) A product can be sold in multiple stores, but only in one city
+C) A product can be sold in multiple stores in multiple cities
+D) A store can only sell one product
+Correct Answer: C) A product can be sold in multiple stores in multiple cities
+
+## MCQ 13
+Question: What type of reporting can be generated using the data warehouse?
+A) Only standard reports
+B) Only ad-hoc reports
+C) Both standard and ad-hoc reports
+D) Only real-time reports
+Correct Answer: C) Both standard and ad-hoc reports
+
+## MCQ 14
+Question: What is the purpose of the "Thành phố" table?
+A) To store information about customer demographics
+B) To store information about products and their quantities in each store
+C) To store information about the cities and their representative offices
+D) To store information about sales transactions
+Correct Answer: C) To store information about the cities and their representative offices
+
+## MCQ 15
+Question: What is the main benefit of using a data warehouse for the enterprise?
+A) To reduce the amount of data stored
+B) To improve the performance of transactions
+C) To provide a centralized repository for data analysis
+D) To reduce the number of customers
+Correct Answer: C) To provide a centralized repository for data analysis
