@@ -20,8 +20,8 @@ os.makedirs(app.config['RESULTS_FOLDER'], exist_ok=True)
 
 # Initialize LangChain LLM
 llm = ChatGroq(
-    api_key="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",
-    model="llama-3.3-70b-versatile",  # Updated model name
+    api_key=os.getenv("GROQ_API_KEY"),
+    model="openai/gpt-oss-120b",  # Updated model name
     temperature=0.0
 )
 
@@ -42,13 +42,13 @@ Generate {num_questions} MCQs. Each should include:
 - The correct answer clearly indicated at the end
 
 Format:
-## MCQ
-Câu hỏi: [question]
-A) [option A]
-B) [option B]
-C) [option C]
-D) [option D]
-Đáp án đúng: [correct option]
+## Câu hỏi (or Question in English documents) [number question]: [question text]
+A. [option A]
+B. [option B]
+C. [option C]
+D. [option D]
+Đáp án đúng (or Correct Answer in English documents): [correct option]
+Dont change anything in the format. Follow it strictly.
 """
 )
 
@@ -96,7 +96,7 @@ def create_pdf(mcqs, filename):
     pdf.add_font('ArialUni', '', font_path)
     pdf.set_font('ArialUni', size=12)
 
-    for mcq in mcqs.split("## MCQ"):
+    for mcq in mcqs.split("##"):
         if mcq.strip():
             pdf.multi_cell(0, 10, mcq.strip())
             pdf.ln(5)

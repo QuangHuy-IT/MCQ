@@ -1,0 +1,39 @@
+## Câu hỏi 1  
+Câu hỏi: Trong quy trình 5 bước phân tích đạo đức được Laudon đề xuất, bước thứ ba yêu cầu chúng ta xác định điều gì?  
+A. Xác định các giải pháp khả thi  
+B. Đánh giá hậu quả của mỗi giải pháp  
+C. Xác định người hoặc nhóm người bị ảnh hưởng  
+D. Loại bỏ cảm xúc để nhìn vào sự thật  
+Đáp án đúng: C  
+
+## Câu hỏi 2  
+Câu hỏi: Nguyên tắc “Quy tắc Vàng” trong các nguyên tắc đạo đức ứng viên (Candidate Principles) khuyên chúng ta nên làm gì?  
+A. Hành động sao cho mang lại lợi ích lớn nhất cho đa số  
+B. Đặt mình vào vị trí của người khác để suy nghĩ  
+C. Tránh mọi rủi ro và hậu quả tiêu cực  
+D. Thực hiện hành động chỉ khi mọi người đều có thể làm được  
+Đáp án đúng: B  
+
+## Câu hỏi 3  
+Câu hỏi: Theo quy định GDPR, người dùng có quyền gì sau khi yêu cầu xóa dữ liệu cá nhân của mình?  
+A. Được hoàn trả toàn bộ phí đã trả cho dịch vụ  
+B. Các công ty phải xóa toàn bộ thông tin và không lưu trữ bản sao nào  
+C. Công ty chỉ cần ẩn dữ liệu khỏi công chúng  
+D. Người dùng phải chờ tối đa 30 ngày để dữ liệu được xóa  
+Đáp án đúng: B  
+
+## Câu hỏi 4  
+Câu hỏi: Công nghệ NORA (Non‑obvious Relationship Awareness) được mô tả trong bài giảng có khả năng làm gì?  
+A. Tự động mã hoá toàn bộ dữ liệu người dùng để bảo mật  
+B. Phân tích dữ liệu để phát hiện các mối quan hệ ẩn giữa các thông tin rời rạc  
+C. Ngăn chặn mọi quảng cáo dựa trên hành vi người dùng  
+D. Thay thế hoàn toàn vai trò của các chuyên gia pháp lý trong việc bảo vệ quyền riêng tư  
+Đáp án đúng: B  
+
+## Câu hỏi 5  
+Câu hỏi: Mô hình phân tích các vấn đề Đạo đức, Xã hội và Chính trị của Laudon mô tả ba cấp độ ảnh hưởng của một hệ thống thông tin mới như thế nào?  
+A. Đầu tiên ảnh hưởng tới luật pháp, sau đó tới cá nhân, cuối cùng tới cộng đồng  
+B. Đầu tiên ảnh hưởng tới cộng đồng, sau đó tới cá nhân, cuối cùng tới nhà nước  
+C. Đầu tiên ảnh hưởng tới cá nhân (đạo đức), sau đó lan rộng tới cộng đồng (xã hội), cuối cùng buộc nhà nước vào cuộc (chính trị)  
+D. Đầu tiên ảnh hưởng tới nhà nước, sau đó tới cộng đồng, cuối cùng tới cá nhân  
+Đáp án đúng: C

@@ -1,0 +1,159 @@
+## Câu hỏi 1  
+Câu hỏi: Dự án được đặt tên là gì?  
+A) FastBuy – Giao hàng nhanh  
+B) ShopNow – Mua sắm thông minh, giao hàng tận tay  
+C) QuickShop – Mua nhanh, giao liền  
+D) HomeDelivery – Giao hàng tận nhà  
+Đáp án đúng: B  
+
+## Câu hỏi 2  
+Câu hỏi: Theo báo cáo Vietnam Report (2024), bao nhiêu phần trăm người tiêu dùng đô thị Việt Nam ưu tiên các dịch vụ tiết kiệm thời gian?  
+A) 55%  
+B) 62%  
+C) 74%  
+D) 81%  
+Đáp án đúng: C  
+
+## Câu hỏi 3  
+Câu hỏi: Giá trị cốt lõi “Minh bạch” trong dự án ShopNow đề cập đến điều gì?  
+A) Giá cả luôn cố định cho mọi sản phẩm  
+B) Mọi bước từ chọn hàng, thanh toán đến giao nhận đều được ghi nhận và hiển thị rõ ràng  
+C) Chỉ cung cấp dịch vụ cho các cửa hàng đã ký hợp đồng  
+D) Đảm bảo thời gian giao hàng dưới 30 phút  
+Đáp án đúng: B  
+
+## Câu hỏi 4  
+Câu hỏi: Thị trường logistics và giao hàng Việt Nam dự kiến đạt bao nhiêu tỷ USD vào năm 2026?  
+A) 20 tỷ USD  
+B) 28 tỷ USD  
+C) 32 tỷ USD  
+D) 40 tỷ USD  
+Đáp án đúng: C  
+
+## Câu hỏi 5  
+Câu hỏi: Phân khúc “mua hộ theo yêu cầu cá nhân” hiện đang có khoảng trống trên thị trường vì lý do nào?  
+A) Không có đủ tài xế giao hàng  
+B) Các nền tảng hiện tại hạn chế về nguồn hàng, chính sách đối tác hoặc mô hình kinh doanh cố định  
+C) Người dùng không tin tưởng vào thanh toán điện tử  
+D) Giá cả quá cao so với mua trực tiếp  
+Đáp án đúng: B  
+
+## Câu hỏi 6  
+Câu hỏi: Trong mô hình quản lý dự án, phần nào được thực hiện theo phương pháp Waterfall?  
+A) Phát triển tính năng UI/UX  
+B) Kiểm thử tự động  
+C) Các hạng mục có tính cố định cao như pháp lý, tài chính, và cơ sở hạ tầng ban đầu  
+D) Thu thập phản hồi người dùng trong sprint  
+Đáp án đúng: C  
+
+## Câu hỏi 7  
+Câu hỏi: Vai trò nào trong Scrum chịu trách nhiệm định hướng sản phẩm và ưu tiên tính năng?  
+A) Scrum Master  
+B) Product Owner  
+C) Development Team  
+D) Project Sponsor  
+Đáp án đúng: B  
+
+## Câu hỏi 8  
+Câu hỏi: AI Scrum Assistant được xây dựng trên nền tảng nào?  
+A) TensorFlow  
+B) Llama 3 hoặc Gemini  
+C) PyTorch  
+D) OpenAI GPT‑4  
+Đáp án đúng: B  
+
+## Câu hỏi 9  
+Câu hỏi: Dự toán doanh thu năm đầu tiên của ShopNow là bao nhiêu?  
+A) 800 triệu VNĐ  
+B) 1,2 tỷ VNĐ  
+C) 1,5 tỷ VNĐ  
+D) 2,0 tỷ VNĐ  
+Đáp án đúng: C  
+
+## Câu hỏi 10  
+Câu hỏi: Theo kế hoạch, thời gian trung bình để giao hàng cho khách hàng là bao lâu?  
+A) Dưới 30 phút  
+B) Dưới 60 phút  
+C) Dưới 90 phút  
+D) Dưới 120 phút  
+Đáp án đúng: C  
+
+## Câu hỏi 11  
+Câu hỏi: KPI “Uptime hệ thống” trong bộ phận công nghệ yêu cầu mức tối thiểu là bao nhiêu?  
+A) ≥ 95%  
+B) ≥ 97%  
+C) ≥ 99%  
+D) ≥ 99.5%  
+Đáp án đúng: D  
+
+## Câu hỏi 12  
+Câu hỏi: Trong chiến lược marketing, ưu đãi “3 đơn đầu miễn phí phí mua hộ” thuộc giai đoạn nào?  
+A) Awareness  
+B) Acquisition  
+C) Retention  
+D) Advocacy  
+Đáp án đúng: B  
+
+## Câu hỏi 13  
+Câu hỏi: AI Performance Tracker giúp gì cho việc đánh giá hiệu suất?  
+A) Tự động tạo báo cáo cá nhân hàng tuần và gợi ý điểm cần cải thiện  
+B) Tự động tăng lương cho nhân viên xuất sắc  
+C) Thay thế hoàn toàn quy trình đánh giá của quản lý  
+D) Chỉ cung cấp dữ liệu cho bộ phận tài chính  
+Đáp án đúng: A  
+
+## Câu hỏi 14  
+Câu hỏi: Đối tượng khách hàng nào được nhắc đến là có nhu cầu mua sắm online nhưng gặp khó khăn trong thao tác?  
+A) Gen Z  
+B) Millennials  
+C) Người trên 55 tuổi  
+D) Người lao động thời vụ  
+Đáp án đúng: C  
+
+## Câu hỏi 15  
+Câu hỏi: Công cụ nào được sử dụng để tạo báo cáo tự động trong dự án?  
+A) ClickUp  
+B) AI Report Generator  
+C) Trello  
+D) Microsoft Project  
+Đáp án đúng: B  
+
+## Câu hỏi 16  
+Câu hỏi: Trong mô hình nhân lực, “Mạng lưới linh hoạt” bao gồm những vai trò nào?  
+A) Chỉ người mua hộ  
+B) Chỉ tài xế giao hàng  
+C) Người mua hộ và tài xế giao hàng  
+D) Nhân viên văn phòng và quản lý dự án  
+Đáp án đúng: C  
+
+## Câu hỏi 17  
+Câu hỏi: AI Matching Engine gán đơn cho người mua hộ dựa trên các tiêu chí nào?  
+A) Tuổi, giới tính, mức lương  
+B) Vị trí hiện tại, lịch sử đánh giá, loại sản phẩm  
+C) Thời gian làm việc, số lượng đơn đã hoàn thành, mức lương tối thiểu  
+D) Đánh giá của khách hàng, số lần đăng nhập, mức độ hoạt động trên mạng xã hội  
+Đáp án đúng: B  
+
+## Câu hỏi 18  
+Câu hỏi: Điểm hòa vốn dự kiến sẽ đạt vào tháng nào nếu tăng trưởng 20%/tháng?  
+A) Tháng 10  
+B) Tháng 12  
+C) Tháng 14  
+D) Tháng 16  
+Đáp án đúng: C  
+
+## Câu hỏi 19  
+Câu hỏi: Trong KPI marketing, chỉ số CPA (Cost Per Acquisition) phải không vượt quá mức nào?  
+A) 20.000 VNĐ  
+B) 30.000 VNĐ  
+C) 40.000 VNĐ  
+D) 50.000 VNĐ  
+Đáp án đúng: C  
+
+## Câu hỏi 20  
+Câu hỏi: Khi có khủng hoảng truyền thông, công cụ AI nào được dùng để quét mạng xã hội và phát hiện xu hướng tiêu cực trong 15 phút đầu?  
+A) AI Media Monitor  
+B) AI Sentiment Analyzer  
+C) AI Crisis Detector  
+D) AI Trend Watcher  
+Đáp án đúng: A
