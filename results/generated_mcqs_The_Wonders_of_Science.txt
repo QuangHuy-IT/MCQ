@@ -1,79 +1,79 @@
-## MCQ 1
-Question: What is science often described as?
-A) A collection of facts
-B) The pursuit of knowledge
-C) A systematic approach to understanding technology
-D) The study of the universe
-Correct Answer: B) The pursuit of knowledge
+## Question  
+Câu hỏi: What are the four main steps of the scientific method as described in the text?  
+A. Observation, speculation, invention, publication  
+B. Observation, hypothesis formulation, experimentation, analysis  
+C. Data collection, theory building, peer review, funding  
+D. Questioning, debating, concluding, celebrating  
+Đáp án đúng: B  
 
-## MCQ 2
-Question: What is at the heart of scientific inquiry?
-A) The theory of relativity
-B) The scientific method
-C) The discovery of penicillin
-D) The study of galaxies
-Correct Answer: B) The scientific method
+## Question  
+Câu hỏi: Which scientist discovered penicillin, a breakthrough that revolutionized medicine?  
+A. Albert Einstein  
+B. Marie Curie  
+C. Alexander Fleming  
+D. Isaac Newton  
+Đáp án đúng: C  
 
-## MCQ 3
-Question: Who discovered penicillin?
-A) Albert Einstein
-B) Alexander Fleming
-C) Isaac Newton
-D) Galileo Galilei
-Correct Answer: B) Alexander Fleming
+## Question  
+Câu hỏi: The theory of relativity, which reshaped our understanding of space and time, was formulated by:  
+A. Nikola Tesla  
+B. Charles Darwin  
+C. Albert Einstein  
+D. Galileo Galilei  
+Đáp án đúng: C  
 
-## MCQ 4
-Question: What is the result of interdisciplinary collaboration in science?
-A) Isolated fields of study
-B) Groundbreaking innovations
-C) A decrease in scientific breakthroughs
-D) The elimination of technology
-Correct Answer: B) Groundbreaking innovations
+## Question  
+Câu hỏi: According to the passage, which field combines biology and chemistry to study molecular mechanisms of life?  
+A. Astrophysics  
+B. Biochemistry  
+C. Geology  
+D. Computer Science  
+Đáp án đúng: B  
 
-## MCQ 5
-Question: What role do technological advancements play in scientific research?
-A) A minor role
-B) A pivotal role
-C) No role
-D) A negative role
-Correct Answer: B) A pivotal role
+## Question  
+Câu hỏi: How do technological advancements aid scientific research, as mentioned in the text?  
+A. By reducing the need for hypothesis testing  
+B. By providing tools like powerful telescopes and sophisticated microscopes  
+C. By eliminating the need for peer review  
+D. By making all experiments fully automated  
+Đáp án đúng: B  
 
-## MCQ 6
-Question: What is the impact of science on society?
-A) It only affects laboratories and classrooms
-B) It shapes our daily lives
-C) It has no impact
-D) It only influences healthcare decisions
-Correct Answer: B) It shapes our daily lives
+## Question  
+Câu hỏi: Which of the following is NOT listed as a way science impacts society in the article?  
+A. Influencing public policy  
+B. Driving economic growth  
+C. Determining artistic trends  
+D. Shaping healthcare decisions  
+Đáp án đúng: C  
 
-## MCQ 7
-Question: Why is it essential to inspire the next generation of scientists?
-A) To reduce the number of scientists
-B) To increase the number of scientists
-C) To cultivate a love for science in young minds
-D) To eliminate STEM education
-Correct Answer: C) To cultivate a love for science in young minds
+## Question  
+Câu hỏi: The article suggests that inspiring future generations in science involves all EXCEPT:  
+A. Encouraging curiosity  
+B. Fostering critical thinking  
+C. Promoting STEM education  
+D. Limiting access to scientific literature  
+Đáp án đúng: D  
 
-## MCQ 8
-Question: What is the result of embracing science?
-A) We only expand our horizons
-B) We only equip ourselves to tackle challenges
-C) We both expand our horizons and equip ourselves to tackle challenges
-D) We do nothing
-Correct Answer: C) We both expand our horizons and equip ourselves to tackle challenges
+## Question  
+Câu hỏi: What role does interdisciplinary collaboration play in scientific progress, according to the passage?  
+A. It isolates each discipline to avoid confusion.  
+B. It leads to groundbreaking innovations by overlapping fields.  
+C. It slows down research due to conflicting methods.  
+D. It replaces the need for the scientific method.  
+Đáp án đúng: B  
 
-## MCQ 9
-Question: What is the scientific method a crucial tool for?
-A) Only investigating the behavior of subatomic particles
-B) Only studying climate change
-C) Helping us make sense of our world
-D) Eliminating the need for observation
-Correct Answer: C) Helping us make sense of our world
+## Question  
+Câu hỏi: Which tool mentioned in the text allows scientists to analyze vast datasets that were previously impossible to handle?  
+A. Traditional slide rules  
+B. Computational tools  
+C. Hand‑written lab notebooks  
+D. Analog thermometers  
+Đáp án đúng: B  
 
-## MCQ 10
-Question: What is science considered to be?
-A) A static collection of facts
-B) A dynamic process that continuously evolves
-C) A study of only the natural world
-D) A study of only technology
-Correct Answer: B) A dynamic process that continuously evolves
+## Question  
+Câu hỏi: The concluding paragraph emphasizes that embracing science helps us:  
+A. Preserve traditional beliefs unchanged.  
+B. Expand horizons and tackle future challenges.  
+C. Avoid any form of critical thinking.  
+D. Focus solely on theoretical speculation.  
+Đáp án đúng: B

@@ -1,0 +1,39 @@
+## Câu hỏi 1
+Câu hỏi: Khi làm bài trên hệ thống, tài khoản và mật khẩu là gì?
+A) Tên viết thường
+B) Mã sinh viên viết hoa
+C) Địa chỉ email
+D) Số điện thoại
+Đáp án đúng: B
+
+## Câu hỏi 2
+Câu hỏi: Để tránh lỗi ngoại lệ trên hệ thống, nên làm gì sau khi gửi dữ liệu?
+A) Đóng kết nối
+B) Flush dữ liệu
+C) Restart hệ thống
+D) Không làm gì
+Đáp án đúng: B
+
+## Câu hỏi 3
+Câu hỏi: Khi sử dụng IDE Netbeans để làm bài, nên chọn loại dự án nào?
+A) Java Application
+B) Java with Maven
+C) Java Web
+D) Java Desktop
+Đáp án đúng: A
+
+## Câu hỏi 4
+Câu hỏi: Khi code class cho các bài Object của TCP, UDP, RMI, nên khai báo gì trên cùng?
+A) Package và implement Serializable
+B) Package và extend Thread
+C) Interface và implement Runnable
+D) Class và extend Object
+Đáp án đúng: A
+
+## Câu hỏi 5
+Câu hỏi: Trọng số của môn thi là gì?
+A) CC 20%, KT 30%, BTL 30%, THI 20%
+B) CC 10%, KT 20%, BTL 20%, THI 50%
+C) CC 30%, KT 20%, BTL 30%, THI 20%
+D) CC 20%, KT 40%, BTL 10%, THI 30%
+Đáp án đúng: B
