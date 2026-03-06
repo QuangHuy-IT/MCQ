@@ -7,6 +7,10 @@ from fpdf import FPDF
 from langchain_groq import ChatGroq
 from langchain.chains import LLMChain
 from langchain.prompts import PromptTemplate
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
 
 # Flask app setup
 app = Flask(__name__)
@@ -136,6 +140,37 @@ def generate_mcqs():
             return render_template('results.html', mcqs=mcqs, txt_filename=txt_file, pdf_filename=pdf_file)
 
     return "Invalid file format or upload error."
+
+@app.route('/history')
+def history():
+    results_folder = app.config['RESULTS_FOLDER']
+    files = []
+    for f in sorted(os.listdir(results_folder), reverse=True):
+        if f.endswith('.txt'):
+            base = f[len('generated_mcqs_'):-len('.txt')]
+            pdf_name = f.replace('.txt', '.pdf')
+            has_pdf = os.path.exists(os.path.join(results_folder, pdf_name))
+            files.append({
+                'name': base.replace('_', ' '),
+                'txt': f,
+                'pdf': pdf_name if has_pdf else None
+            })
+    return render_template('history.html', files=files)
+
+@app.route('/view/<filename>')
+def view_file(filename):
+    if not filename.endswith('.txt'):
+        return "Không hỗ trợ xem file này.", 400
+    path = os.path.join(app.config['RESULTS_FOLDER'], filename)
+    if not os.path.exists(path):
+        return "File không tồn tại.", 404
+    with open(path, 'r', encoding='utf-8') as f:
+        content = f.read()
+    base = filename[len('generated_mcqs_'):-len('.txt')]
+    name = base.replace('_', ' ')
+    pdf_name = filename.replace('.txt', '.pdf')
+    has_pdf = os.path.exists(os.path.join(app.config['RESULTS_FOLDER'], pdf_name))
+    return render_template('view.html', content=content, name=name, txt_filename=filename, pdf_filename=pdf_name if has_pdf else None)
 
 @app.route('/download/<filename>')
 def download_file(filename):

@@ -1,0 +1,34 @@
+## Question 1: At what time did Daniel's alarm clock ring in the morning?  
+A. 5:30  
+B. 6:30  
+C. 7:00  
+D. 8:00  
+Correct Answer: B  
+
+## Question 2: What did Daniel have for breakfast?  
+A. Cereal and milk  
+B. Pancakes with syrup  
+C. Coffee and two slices of toast with butter  
+D. Yogurt and fruit  
+Correct Answer: C  
+
+## Question 3: What is Daniel’s profession?  
+A. Software engineer  
+B. Graphic designer  
+C. Marketing manager  
+D. Teacher  
+Correct Answer: B  
+
+## Question 4: Around what time did Daniel finish the main design for the project?  
+A. 3:00 PM  
+B. 4:30 PM  
+C. 5:30 PM  
+D. 6:45 PM  
+Correct Answer: C  
+
+## Question 5: What dish did Daniel prepare for dinner that evening?  
+A. Grilled salmon with rice  
+B. Pasta with vegetables and chicken  
+C. Beef stir‑fry with noodles  
+D. Vegetable soup with bread  
+Correct Answer: B

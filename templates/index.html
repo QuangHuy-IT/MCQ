@@ -2,23 +2,117 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tạo Câu Hỏi Trắc Nghiệm</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; }
+        .navbar { background: rgba(255,255,255,0.95) !important; backdrop-filter: blur(10px); box-shadow: 0 2px 15px rgba(0,0,0,0.08); }
+        .navbar-brand { font-weight: 700; color: #5a4fcf !important; font-size: 1.3rem; }
+        .nav-link { font-weight: 500; color: #444 !important; transition: color 0.2s; }
+        .nav-link:hover, .nav-link.active { color: #5a4fcf !important; }
+        .main-card { background: #fff; border-radius: 20px; box-shadow: 0 20px 60px rgba(0,0,0,0.15); border: none; overflow: hidden; }
+        .card-header-custom { background: linear-gradient(135deg, #5a4fcf, #764ba2); padding: 2rem 2rem 1.5rem; }
+        .card-header-custom h2 { color: #fff; font-weight: 700; margin: 0; }
+        .card-header-custom p { color: rgba(255,255,255,0.8); margin: 0.5rem 0 0; }
+        .card-body-custom { padding: 2rem; }
+        .upload-area { border: 2px dashed #c4b5fd; border-radius: 12px; padding: 2rem; text-align: center; background: #f8f7ff; transition: all 0.3s; cursor: pointer; }
+        .upload-area:hover { border-color: #5a4fcf; background: #ede9fe; }
+        .upload-area i { font-size: 2.5rem; color: #5a4fcf; }
+        .upload-area .file-name { color: #5a4fcf; font-weight: 600; margin-top: 0.5rem; }
+        .btn-generate { background: linear-gradient(135deg, #5a4fcf, #764ba2); border: none; padding: 0.75rem 2rem; font-size: 1.05rem; font-weight: 600; border-radius: 10px; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-generate:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(90,79,207,0.35); }
+        .form-control:focus { border-color: #5a4fcf; box-shadow: 0 0 0 0.2rem rgba(90,79,207,0.15); }
+        .form-label { font-weight: 600; color: #333; }
+    </style>
 </head>
-<body class="bg-light">
-    <div class="container mt-5">
-        <h2 class="text-center mb-4">Tải Tài Liệu Lên Để Tạo Câu Hỏi Trắc Nghiệm</h2>
-        <form method="POST" action="/generate" enctype="multipart/form-data" class="border p-4 bg-white shadow-sm">
-            <div class="mb-3">
-                <label for="file" class="form-label">Chọn tệp (PDF, DOCX hoặc TXT):</label>
-                <input class="form-control" type="file" name="file" id="file" required>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="/"><i class="bi bi-lightbulb"></i> MCQ Generator</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/"><i class="bi bi-house-door"></i> Trang chủ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/history"><i class="bi bi-clock-history"></i> Các văn bản đã tạo</a>
+                    </li>
+                </ul>
             </div>
-            <div class="mb-3">
-                <label for="num_questions" class="form-label">Số lượng câu hỏi:</label>
-                <input class="form-control" type="number" name="num_questions" id="num_questions" min="1" value="5" required>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-7 col-md-9">
+                <div class="main-card">
+                    <div class="card-header-custom">
+                        <h2><i class="bi bi-file-earmark-text"></i> Tạo Câu Hỏi Trắc Nghiệm</h2>
+                        <p>Tải tài liệu lên và để AI tự động tạo câu hỏi cho bạn</p>
+                    </div>
+                    <div class="card-body-custom">
+                        <form method="POST" action="/generate" enctype="multipart/form-data" id="mcqForm">
+                            <div class="mb-4">
+                                <label class="form-label"><i class="bi bi-upload"></i> Chọn tệp tài liệu</label>
+                                <div class="upload-area" id="uploadArea" onclick="document.getElementById('file').click()">
+                                    <i class="bi bi-cloud-arrow-up"></i>
+                                    <p class="mt-2 mb-0 text-muted">Kéo thả hoặc nhấn để chọn tệp</p>
+                                    <small class="text-muted">Hỗ trợ: PDF, DOCX, TXT</small>
+                                    <p class="file-name" id="fileName" style="display:none"></p>
+                                </div>
+                                <input type="file" name="file" id="file" accept=".pdf,.docx,.txt" required hidden>
+                            </div>
+                            <div class="mb-4">
+                                <label for="num_questions" class="form-label"><i class="bi bi-list-ol"></i> Số lượng câu hỏi</label>
+                                <input class="form-control form-control-lg" type="number" name="num_questions" id="num_questions" min="1" max="50" value="5" required>
+                            </div>
+                            <div class="d-grid">
+                                <button class="btn btn-primary btn-generate btn-lg" type="submit" id="submitBtn">
+                                    <i class="bi bi-magic"></i> Tạo Câu Hỏi Trắc Nghiệm
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
             </div>
-            <button class="btn btn-primary" type="submit">Tạo Câu Hỏi Trắc Nghiệm</button>
-        </form>
+        </div>
     </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const fileInput = document.getElementById('file');
+        const uploadArea = document.getElementById('uploadArea');
+        const fileName = document.getElementById('fileName');
+
+        fileInput.addEventListener('change', function() {
+            if (this.files.length > 0) {
+                fileName.textContent = this.files[0].name;
+                fileName.style.display = 'block';
+                uploadArea.style.borderColor = '#5a4fcf';
+                uploadArea.style.background = '#ede9fe';
+            }
+        });
+
+        // Drag and drop
+        uploadArea.addEventListener('dragover', e => { e.preventDefault(); uploadArea.style.borderColor = '#5a4fcf'; uploadArea.style.background = '#ede9fe'; });
+        uploadArea.addEventListener('dragleave', () => { uploadArea.style.borderColor = '#c4b5fd'; uploadArea.style.background = '#f8f7ff'; });
+        uploadArea.addEventListener('drop', e => {
+            e.preventDefault();
+            fileInput.files = e.dataTransfer.files;
+            fileInput.dispatchEvent(new Event('change'));
+        });
+
+        // Loading state
+        document.getElementById('mcqForm').addEventListener('submit', function() {
+            const btn = document.getElementById('submitBtn');
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span> Đang tạo câu hỏi...';
+        });
+    </script>
 </body>
 </html>

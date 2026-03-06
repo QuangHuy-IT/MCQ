@@ -1,4 +1,4 @@
-#!E:\Ki-2-nam-4\MCQ Generator\venv\Scripts\python.exe
+#!D:\Ki-2-nam-4\MCQ Generator\venv\Scripts\python.exe
 """A command line tool for extracting text and images from PDF and
 output it to plain text, html, xml or tags.
 """
